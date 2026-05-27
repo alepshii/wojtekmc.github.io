@@ -1,0 +1,163 @@
+# ============================================
+#   WojtekMC - Plik Konfiguracyjny
+#   Edytuj ten plik aby dostosować stronę
+# ============================================
+
+server:
+  name: "WojtekMC"
+  ip: "play.wojtekmc.pl"
+  version: "1.21+"
+  description: "Anarchia Practice - Graj bez zasad, walcz o dominację!"
+  tagline: "Najlepsza anarchia practice w Polsce"
+
+# ── Czcionka ──────────────────────────────────────────────────────────────
+# Zostaw path puste aby użyć domyślnej (Nunito - pełna obsługa polskich znaków)
+# Podaj ścieżkę do pliku .ttf / .woff / .woff2 aby użyć własnej czcionki
+# Przykład: path: "assets/fonts/MojaCzcionka.ttf"
+font:
+  path: ""
+  name: "Nunito"
+
+banner:
+  # Ścieżka do banera (relatywna od index.html)
+  # Umieść plik PNG w assets/baner.png
+  path: "assets/baner.png"
+  alt: "WojtekMC Banner"
+
+socials:
+  discord: "https://discord.gg/wojtekmc"
+  youtube: ""
+  tiktok: ""
+  instagram: ""
+  twitter: ""
+  # Ustaw na "" aby ukryć ikonę
+
+shop:
+  payment_methods:
+    - "BLIK"
+    - "PaySafeCard"
+  max_quantity: 64
+  currency: "zł"
+  contact_email: "sklep@wojtekmc.pl"
+
+  ranks:
+    - id: "vip"
+      name: "VIP"
+      color: "#FFFF55"   # &e – żółty
+      price_monthly: 2.50
+      price_forever: 5.00
+      popular: false
+      features:
+        - "Prefix [VIP] na czacie"
+        - "Dostęp do /fly w lobby"
+        - "Kolorowy nick"
+        - "Priorytet w kolejce"
+        - "2 sloty EnderChest"
+
+    - id: "svip"
+      name: "SVIP"
+      color: "#FFAA00"   # &6 – złoty
+      price_monthly: 5.00
+      price_forever: 10.00
+      popular: false
+      features:
+        - "Wszystko z VIP"
+        - "Prefix [SVIP] na czacie"
+        - "3 sloty EnderChest"
+
+    - id: "gvip"
+      name: "GVIP"
+      color: "#55FFFF"   # &b – aqua
+      price_monthly: 10.00
+      price_forever: 15.00
+      popular: true
+      features:
+        - "Wszystko z SVIP"
+        - "Prefix [GVIP] na czacie"
+        - "Własny tag na czacie"
+        - "4 sloty EnderChest"
+
+    - id: "wojt"
+      name: "WOJT"
+      color: "#FFFFFF"   # &f – biały
+      price_monthly: 15.00
+      price_forever: 20.00
+      popular: false
+      features:
+        - "Wszystko z GVIP"
+        - "Prefix [WOJT] na czacie"
+        - "Dostęp do wszystkich komend"
+        - "Własna skrzynka WOJT"
+        - "5 slotów EnderChest (max)"
+
+  packages:
+    - id: "starter"
+      name: "Pakiet Startowy"
+      price: 7.00
+      popular: false
+      contents:
+        - "VIP na miesiąc"
+        - "1x Klucz Anarchiczny"
+        - "3x Klucz Epicki"
+
+    - id: "beginner"
+      name: "Pakiet Początkującego"
+      price: 15.00
+      popular: true
+      contents:
+        - "SVIP na miesiąc"
+        - "3x Klucz Anarchiczny"
+        - "8x Klucz Epicki"
+        - "1x Klucz z Petami"
+
+    - id: "wojtek"
+      name: "Pakiet Wojtka"
+      price: 25.00
+      popular: false
+      contents:
+        - "WOJT na miesiąc"
+        - "6x Klucz Anarchiczny"
+        - "12x Klucz Epicki"
+        - "3x Klucz z Petami"
+        - "1x Klucz WOJT"
+
+  keys:
+    - id: "key_wojt"
+      name: "Klucz WOJT"
+      price: 5.00
+      popular: false
+      color: "#FFFFFF"   # &f – biały
+      icon: "🗝️"
+
+    - id: "key_anarchic"
+      name: "Klucz Anarchiczny"
+      price: 4.00
+      popular: false
+      color: "#FFAA00"   # &6 – złoty
+      icon: "🔑"
+
+    - id: "key_pets"
+      name: "Klucz z Petami"
+      price: 3.00
+      popular: false
+      color: "#55FFFF"   # &b – aqua
+      icon: "🐾"
+
+    - id: "key_epic"
+      name: "Klucz Epicki"
+      price: 2.00
+      popular: true
+      color: "#FFFF55"   # &e – żółty
+      icon: "⚡"
+
+    - id: "key_rare"
+      name: "Klucz Rzadki"
+      price: 1.00
+      popular: false
+      color: "#AAAAAA"   # &7 – szary
+      icon: "💎"
+
+footer:
+  made_by: "kieye"
+  year: "2025"
+  copyright_note: "WojtekMC nie jest powiązany z Mojang AB ani Microsoft Corporation."

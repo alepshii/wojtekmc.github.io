@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WojtekMC – Anarchia Practice</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font z obsługą polskich znaków (domyślnie Nunito) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+  <!-- Font Awesome for social icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Dynamiczne ładowanie custom czcionki z config.js -->
+  <style id="custom-font-style"></style>
+</head>
+<body>
+
+<!-- ========== PARTICLES BACKGROUND ========== -->
+<div id="particles-bg"></div>
+
+<!-- ========== NAVBAR ========== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <div class="nav-logo" id="nav-logo">WojtekMC</div>
+    <ul class="nav-links">
+      <li><a href="#home">Strona główna</a></li>
+      <li><a href="#ip-section">IP Serwera</a></li>
+      <li><a href="#shop">Sklep</a></li>
+      <li><a href="#socials">Socials</a></li>
+    </ul>
+    <button class="nav-shop-btn" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">
+      Kup rangę
+    </button>
+  </div>
+</nav>
+
+<!-- ========== HERO / BANNER ========== -->
+<section class="hero" id="home">
+  <div class="hero-banner-wrap">
+    <img id="hero-banner" src="assets/baner.png" alt="WojtekMC Banner" class="hero-banner" />
+  </div>
+  <div class="hero-content">
+    <div class="hero-title-wrap">
+      <h1 class="hero-title" id="hero-title">WojtekMC</h1>
+      <div class="hero-title-underline"></div>
+    </div>
+    <p class="hero-tagline" id="hero-tagline">Anarchia Practice – Graj bez zasad, walcz o dominację!</p>
+    <div class="hero-badges">
+      <span class="badge badge-anarchy">Anarchia</span>
+      <span class="badge badge-practice">Practice</span>
+      <span class="badge badge-pvp">PvP</span>
+    </div>
+    <div class="hero-btns">
+      <button class="btn-primary" onclick="copyIP()">
+        Kopiuj IP
+      </button>
+      <button class="btn-secondary" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">
+        Sklep
+      </button>
+    </div>
+  </div>
+  <div class="hero-scroll-hint">
+    <span>▼</span>
+  </div>
+</section>
+
+<!-- ========== IP SECTION ========== -->
+<section class="ip-section" id="ip-section">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Dołącz do serwera</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="ip-card">
+      <div class="ip-card-glow"></div>
+      <div class="ip-info">
+        <div class="ip-label">Adres IP Serwera</div>
+        <div class="ip-address" id="ip-display">play.wojtekmc.pl</div>
+        <div class="ip-version" id="ip-version">Wersja: 1.21+</div>
+      </div>
+      <button class="ip-copy-btn" onclick="copyIP()" id="copy-btn">
+        <span id="copy-icon"></span>
+        <span id="copy-text">Kopiuj IP</span>
+      </button>
+    </div>
+    <div class="ip-steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <div class="step-text">Otwórz Minecraft</div>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <div class="step-text">Multiplayer</div>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <div class="step-text">Dodaj serwer</div>
+      </div>
+      <div class="step-arrow">→</div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <div class="step-text">Wklej IP i graj!</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== ABOUT SECTION ========== -->
+<section class="about-section" id="about">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">O serwerze</h2>
+      <div class="section-line"></div>
+    </div>
+    <div class="about-grid">
+      <div class="about-card">
+        <div class="about-icon">⚔️</div>
+        <h3>Anarchia</h3>
+        <p>Brak zasad, brak granic. Rób co chcesz – buduj, niszcz, walcz. Prawdziwa anarchia w stylu anarchia.gg.</p>
+      </div>
+      <div class="about-card">
+        <div class="about-icon">🚫</div>
+        <h3>No Cheats</h3>
+        <p>Jedyna zasada – zakaz cheatowania. Graj fair, wygrywaj umiejętnościami, nie hackami.</p>
+      </div>
+      <div class="about-card">
+        <div class="about-icon">🌍</div>
+        <h3>Polska społeczność</h3>
+        <p>Dołącz do polskiej społeczności graczy. Znajdź sojuszników lub wrogów – wybór należy do ciebie.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SHOP SECTION ========== -->
+<section class="shop-section" id="shop">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="section-title">Sklep</h2>
+      <div class="section-line"></div>
+      <p class="section-subtitle">Wspieraj serwer i zdobywaj wyjątkowe przywileje!</p>
+    </div>
+
+    <!-- Shop Tabs -->
+    <div class="shop-tabs">
+      <button class="shop-tab active" data-tab="ranks" onclick="switchTab('ranks', this)">Rangi</button>
+      <button class="shop-tab" data-tab="packages" onclick="switchTab('packages', this)">Pakiety</button>
+      <button class="shop-tab" data-tab="keys" onclick="switchTab('keys', this)">Inne</button>
+    </div>
+
+    <!-- RANKS TAB -->
+    <div class="shop-tab-content active" id="tab-ranks">
+      <div class="ranks-grid" id="ranks-grid">
+        <!-- filled by JS -->
+      </div>
+    </div>
+
+    <!-- PACKAGES TAB -->
+    <div class="shop-tab-content" id="tab-packages">
+      <div class="packages-grid" id="packages-grid">
+        <!-- filled by JS -->
+      </div>
+    </div>
+
+    <!-- KEYS TAB -->
+    <div class="shop-tab-content" id="tab-keys">
+      <div class="keys-grid" id="keys-grid">
+        <!-- filled by JS -->
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== PURCHASE MODAL ========== -->
+<div class="modal-overlay" id="modal-overlay" onclick="closeModal(event)">
+  <div class="modal" id="purchase-modal">
+    <button class="modal-close" onclick="closeModalDirect()">X</button>
+    <h2 class="modal-title" id="modal-title">Kup przedmiot</h2>
+    <div class="modal-item-info" id="modal-item-info"></div>
+
+    <form class="modal-form" id="purchase-form" onsubmit="submitPurchase(event)">
+
+      <!-- Nick -->
+      <div class="form-group">
+        <label for="mc-nick">Nick w Minecraft <span class="required">*</span></label>
+        <input type="text" id="mc-nick" placeholder="Twój nick MC" required maxlength="16"
+               pattern="[a-zA-Z0-9_]{3,16}" title="Nick musi mieć 3-16 znaków (litery, cyfry, _)" />
+      </div>
+
+      <!-- Quantity (only for keys) -->
+      <div class="form-group" id="qty-group" style="display:none">
+        <label for="quantity">Ilość <span class="required">*</span> <span class="qty-hint">(max 64)</span></label>
+        <div class="qty-control">
+          <button type="button" class="qty-btn" onclick="changeQty(-1)">−</button>
+          <input type="number" id="quantity" value="1" min="1" max="64" required />
+          <button type="button" class="qty-btn" onclick="changeQty(1)">+</button>
+        </div>
+        <div class="modal-price-total" id="price-total"></div>
+      </div>
+
+      <!-- Payment -->
+      <div class="form-group">
+        <label>Metoda płatności <span class="required">*</span></label>
+        <div class="payment-options" id="payment-options">
+          <!-- filled by JS -->
+        </div>
+      </div>
+
+      <!-- Email (optional) -->
+      <div class="form-group">
+        <label for="email">Gmail (opcjonalne)</label>
+        <input type="email" id="email" placeholder="twoj@gmail.com" />
+        <small class="form-hint">Wyślemy potwierdzenie zakupu na podany adres.</small>
+      </div>
+
+      <!-- Digital goods notice -->
+      <div class="digital-notice">
+        <span class="notice-icon">!</span>
+        <p>To jest przedmiot cyfrowy. Po zakupie nie podlega zwrotowi zgodnie z art. 38 pkt 13 ustawy o prawach konsumenta.</p>
+      </div>
+
+      <!-- Discord info -->
+      <div class="discord-notice">
+        <p>Po kliknięciu przycisku zostanie skopiowane Twoje zamówienie do schowka, a następnie zostaniesz przekierowany na nasz Discord — otwórz ticket i wklej zamówienie.</p>
+        <details class="faq-dropdown">
+          <summary>Dlaczego?</summary>
+          <p>API za trudne, kaski brak na eksperta - Dev team</p>
+        </details>
+      </div>
+
+      <button type="submit" class="btn-buy-confirm">
+        Kup przez Discord
+      </button>
+    </form>
+  </div>
+</div>
+
+<!-- ========== TOAST ========== -->
+<div class="toast" id="toast"></div>
+
+<!-- ========== SOCIALS / FOOTER ========== -->
+<footer class="footer" id="socials">
+  <div class="footer-glow"></div>
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo" id="footer-logo">WojtekMC</div>
+        <p class="footer-desc" id="footer-desc">Anarchia Practice – Graj bez zasad, walcz o dominację!</p>
+      </div>
+      <div class="footer-socials">
+        <h3 class="footer-socials-title">Znajdź nas</h3>
+        <div class="social-icons" id="social-icons">
+          <!-- filled by JS -->
+        </div>
+      </div>
+      <div class="footer-links">
+        <h3>Nawigacja</h3>
+        <ul>
+          <li><a href="#home">Strona główna</a></li>
+          <li><a href="#ip-section">IP Serwera</a></li>
+          <li><a href="#shop">Sklep</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy" id="footer-copy">
+        © <span id="footer-year">2026</span> WojtekMC. Wszelkie prawa zastrzeżone.
+      </div>
+      <div class="footer-made" id="footer-made">
+        Strona stworzona przez <span class="footer-author">kieye</span>
+      </div>
+      <div class="footer-disclaimer" id="footer-disclaimer">
+        WojtekMC nie jest powiązany z Mojang AB ani Microsoft Corporation. Minecraft jest znakiem towarowym Mojang AB.
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="config.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
