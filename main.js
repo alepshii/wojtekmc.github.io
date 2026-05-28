@@ -1,12 +1,4 @@
-/**
- * WojtekMC – main.js
- * Logika strony, sklep, animacje, modal
- */
-
-// ─── Custom font loader ───────────────────────────────────────────────────
-// Reads CONFIG.font and injects a @font-face + updates --font-main variable.
-// Supports .ttf, .woff, .woff2 – just set the path in config.js.
-
+// logika tego syfu
 function applyCustomFont() {
   const fontCfg = CONFIG.font;
   if (!fontCfg || !fontCfg.path) return; // no custom font, use Nunito from Google
@@ -33,12 +25,12 @@ function applyCustomFont() {
   }
 }
 
-// ─── Apply config to DOM ───────────────────────────────────────────────────
+// Apply config to DOM 
 
 function applyConfig() {
   const C = CONFIG;
 
-  // Server name & tagline — logo z kolorowym MC
+  // Server name & tagline
   const logoHTML = `<span style="color:#ffffff">Wojtek</span><span style="color:#4ac800">MC</span>`;
   document.title = `${C.server.name} – Anarchia Practice`;
   setHTML("nav-logo",      logoHTML);
@@ -81,7 +73,7 @@ function setHTML(id, val) {
   if (el) el.innerHTML = val;
 }
 
-// ─── Socials ──────────────────────────────────────────────────────────────
+// Socials 
 
 const SOCIAL_META = {
   discord:   { icon: "fab fa-discord",   label: "Discord",   color: "#5865f2" },
@@ -116,7 +108,7 @@ function buildSocials() {
   }
 }
 
-// ─── Shop – Ranks ─────────────────────────────────────────────────────────
+// Shop – Ranks 
 
 function buildRanks() {
   const grid = document.getElementById("ranks-grid");
@@ -161,7 +153,7 @@ function buildRanks() {
   });
 }
 
-// ─── Shop – Packages ──────────────────────────────────────────────────────
+// Shop – bundles
 
 function buildPackages() {
   const grid = document.getElementById("packages-grid");
@@ -188,7 +180,7 @@ function buildPackages() {
   });
 }
 
-// ─── Shop – Keys ──────────────────────────────────────────────────────────
+// Shop – Keys
 
 function buildKeys() {
   const grid = document.getElementById("keys-grid");
@@ -211,7 +203,7 @@ function buildKeys() {
   });
 }
 
-// ─── Payment options ──────────────────────────────────────────────────────
+// Payment options 
 
 function buildPaymentOptions() {
   const container = document.getElementById("payment-options");
@@ -232,7 +224,7 @@ function getPaymentIcon(method) {
   return "";
 }
 
-// ─── Shop Tabs ────────────────────────────────────────────────────────────
+// shop tabs
 
 function switchTab(tabName, btn) {
   document.querySelectorAll(".shop-tab").forEach(t => t.classList.remove("active"));
@@ -255,7 +247,7 @@ function switchTab(tabName, btn) {
   }
 }
 
-// ─── Modal ────────────────────────────────────────────────────────────────
+// modal
 
 let currentItem = null;
 
@@ -415,7 +407,7 @@ function submitPurchase(e) {
   }, 1800);
 }
 
-// ─── Copy IP ──────────────────────────────────────────────────────────────
+// Copy IP 
 
 function copyIP() {
   const ip = CONFIG.server.ip;
@@ -446,7 +438,7 @@ function copyIP() {
   });
 }
 
-// ─── Toast ────────────────────────────────────────────────────────────────
+// toast
 
 let toastTimer = null;
 function showToast(msg, type = "info") {
@@ -460,7 +452,7 @@ function showToast(msg, type = "info") {
   }, 3000);
 }
 
-// ─── Navbar scroll effect ─────────────────────────────────────────────────
+// navbar scroll effect
 
 window.addEventListener("scroll", () => {
   const navbar = document.getElementById("navbar");
@@ -469,7 +461,7 @@ window.addEventListener("scroll", () => {
   }
 });
 
-// ─── Particles background ─────────────────────────────────────────────────
+// background
 
 function initParticles() {
   const container = document.getElementById("particles-bg");
@@ -495,7 +487,7 @@ function initParticles() {
   }
 }
 
-// ─── Scroll reveal animations ─────────────────────────────────────────────
+// scroll anim
 
 function initScrollReveal() {
   const observer = new IntersectionObserver((entries) => {
@@ -514,7 +506,7 @@ function initScrollReveal() {
     });
 }
 
-// ─── Smooth scroll for nav links ──────────────────────────────────────────
+// smooth scroll nav links
 
 document.querySelectorAll('a[href^="#"]').forEach(a => {
   a.addEventListener("click", e => {
@@ -524,13 +516,13 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
   });
 });
 
-// ─── Helpers ──────────────────────────────────────────────────────────────
+// helpers
 
 function formatPrice(price) {
   return price.toFixed(2).replace(".", ",") + " " + CONFIG.shop.currency;
 }
 
-// ─── Init ─────────────────────────────────────────────────────────────────
+// init
 
 document.addEventListener("DOMContentLoaded", () => {
   applyCustomFont();

@@ -1,26 +1,15 @@
-/**
- * WojtekMC – Konfiguracja strony
- * Ten plik jest generowany z config.yml lub edytowany ręcznie.
- * Zmień wartości tutaj aby dostosować stronę.
- * ============================================================
- */
-
 const CONFIG = {
 
-  // ── Czcionka ──────────────────────────────────────────────
-  // Możesz podać ścieżkę do własnego pliku .ttf lub .woff/.woff2
-  // np. "assets/fonts/MojaFontka.ttf"
-  // Zostaw "" aby użyć domyślnej czcionki (Nunito z Google Fonts)
   font: {
-    path:   "",          // np. "assets/fonts/MyCzcionka.ttf"
+    path:   "",          // np. "assets/fonts/font.ttf"
     name:   "Nunito",    // nazwa rodziny (dowolna, używana w CSS)
   },
 
   server: {
     name:        "WojtekMC",
-    ip:          "play.wojtekmc.pl",
+    ip:          "WojtekMC.FUN",
     version:     "1.21+",
-    description: "Anarchia Practice – Graj bez zasad, walcz o dominację!",
+    description: "Anarchia Practice – Ćwicz i dominuj!",
     tagline:     "Najlepsza anarchia practice w Polsce",
   },
 
@@ -31,7 +20,7 @@ const CONFIG = {
   },
 
   socials: {
-    discord:   "https://discord.gg/wojtekmc",
+    discord:   "https://dc.gg/wojtekmc",
     youtube:   "",       // zostaw "" aby ukryć
     tiktok:    "",
     instagram: "",
@@ -42,8 +31,8 @@ const CONFIG = {
     paymentMethods: ["Przelew na telefon", "PaySafeCard"],
     maxQuantity:    64,
     currency:       "zł",
-    contactEmail:   "sklep@wojtekmc.pl",
-    discordUrl:     "https://discord.gg/wojtekmc",  // link do ticketów
+    contactEmail:   "kontakt@wojtekmc.fun",
+    discordUrl:     "https://dc.gg/wojtekmc",  // link do ticketów
 
     ranks: [
       {
@@ -58,6 +47,7 @@ const CONFIG = {
           "Dostęp do /fly w lobby",
           "Priorytet w kolejce",
           "2 sloty EnderChest",
+          "Dostęp do kita VIP",
         ],
       },
       {
@@ -71,6 +61,7 @@ const CONFIG = {
           "Wszystko z VIP",
           "Prefix SVIP na czacie",
           "3 sloty EnderChest",
+          "Dostęp do kita SVIP",
         ],
       },
       {
@@ -84,6 +75,7 @@ const CONFIG = {
           "Wszystko z SVIP",
           "Prefix GVIP na czacie",
           "4 sloty EnderChest",
+          "Dostęp do kita GVIP",
         ],
       },
       {
@@ -99,6 +91,7 @@ const CONFIG = {
           "Dostęp do wszystkich komend",
           "Własna skrzynka WOJT",
           "5 slotów EnderChest (max)",
+          "Dostęp do kita WOJT",
         ],
       },
     ],

@@ -1,9 +1,4 @@
-/* ============================================================
-   WojtekMC – style.css
-   Kolorystyka: biało-żółta | Czcionka: Nunito (konfigurowalna)
-   ============================================================ */
-
-/* ── Variables ── */
+/* var */
 :root {
   --yellow:       #4ac800;
   --yellow-light: #5ee600;
@@ -24,7 +19,7 @@
   --transition:   0.25s ease;
 }
 
-/* ── Reset & Base ── */
+/* reset / base */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 html { scroll-behavior: smooth; }
@@ -48,7 +43,7 @@ img { max-width: 100%; display: block; }
   padding: 0 24px;
 }
 
-/* ── Section headers ── */
+/* headers */
 .section-header {
   text-align: center;
   margin-bottom: 48px;
@@ -76,7 +71,7 @@ img { max-width: 100%; display: block; }
   margin-top: 8px;
 }
 
-/* ── Particles ── */
+/* particles */
 #particles-bg {
   position: fixed;
   inset: 0;
@@ -100,7 +95,7 @@ img { max-width: 100%; display: block; }
   100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
 }
 
-/* ── Navbar ── */
+/* nav */
 .navbar {
   position: fixed;
   top: 0; left: 0; right: 0;
@@ -168,7 +163,7 @@ img { max-width: 100%; display: block; }
   transform: translateY(-1px);
 }
 
-/* ── Hero ── */
+/* hero */
 .hero {
   position: relative;
   min-height: 100vh;
@@ -349,7 +344,7 @@ img { max-width: 100%; display: block; }
   50%       { transform: translateX(-50%) translateY(8px); }
 }
 
-/* ── IP Section ── */
+/* ip section */
 .ip-section {
   padding: 80px 0;
   background: var(--dark-2);
@@ -484,7 +479,7 @@ img { max-width: 100%; display: block; }
   opacity: 0.5;
 }
 
-/* ── About Section ── */
+/* about seection */
 .about-section {
   padding: 80px 0;
   background: var(--dark);
@@ -533,7 +528,7 @@ img { max-width: 100%; display: block; }
   line-height: 1.7;
 }
 
-/* ── Shop Section ── */
+/* shop section */
 .shop-section {
   padding: 80px 0;
   background: var(--dark-2);
@@ -577,7 +572,7 @@ img { max-width: 100%; display: block; }
 .shop-tab-content { display: none; }
 .shop-tab-content.active { display: block; }
 
-/* ── Ranks Grid ── */
+/* ranks grid */
 .ranks-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -735,7 +730,7 @@ img { max-width: 100%; display: block; }
   box-shadow: 0 5px 0 var(--yellow-dark);
 }
 
-/* ── Packages Grid ── */
+/* bundles grid */
 .packages-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -823,7 +818,7 @@ img { max-width: 100%; display: block; }
   box-shadow: 0 5px 0 var(--yellow-dark);
 }
 
-/* ── Keys Grid ── */
+/* key grid */
 .keys-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
@@ -892,7 +887,7 @@ img { max-width: 100%; display: block; }
   color: var(--key-color, var(--yellow));
 }
 
-/* ── Modal ── */
+/* modal */
 .modal-overlay {
   position: fixed;
   inset: 0;
@@ -1208,7 +1203,7 @@ img { max-width: 100%; display: block; }
   box-shadow: 0 6px 0 var(--yellow-dark);
 }
 
-/* ── Toast ── */
+/* toast */
 .toast {
   position: fixed;
   bottom: 24px;
@@ -1236,7 +1231,7 @@ img { max-width: 100%; display: block; }
 .toast.success { border-color: #4caf50; color: #81c784; }
 .toast.error   { border-color: #f44336; color: #e57373; }
 
-/* ── Footer ── */
+/* footer */
 .footer {
   position: relative;
   background: var(--dark-2);
@@ -1371,7 +1366,7 @@ img { max-width: 100%; display: block; }
   font-weight: 600;
 }
 
-/* ── Scroll Reveal Animations ── */
+/* scroll anim */
 .reveal {
   opacity: 0;
   transform: translateY(30px);
@@ -1383,13 +1378,13 @@ img { max-width: 100%; display: block; }
   transform: translateY(0);
 }
 
-/* ── Scrollbar ── */
+/* scrollbar */
 ::-webkit-scrollbar { width: 6px; }
 ::-webkit-scrollbar-track { background: var(--dark); }
 ::-webkit-scrollbar-thumb { background: rgba(255,215,0,0.3); border-radius: 3px; }
 ::-webkit-scrollbar-thumb:hover { background: rgba(255,215,0,0.6); }
 
-/* ── Responsive ── */
+/* responsive */
 @media (max-width: 900px) {
   .footer-top {
     grid-template-columns: 1fr 1fr;
@@ -1441,7 +1436,7 @@ img { max-width: 100%; display: block; }
   .btn-primary, .btn-secondary { width: 100%; justify-content: center; }
 }
 
-/* ── Selection color ── */
+/* section color */
 ::selection {
   background: rgba(255,215,0,0.3);
   color: var(--white);

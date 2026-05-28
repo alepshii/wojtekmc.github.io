@@ -5,20 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>WojtekMC – Anarchia Practice</title>
   <link rel="stylesheet" href="style.css" />
-  <!-- Font z obsługą polskich znaków (domyślnie Nunito) -->
+  <!-- font polish char nunito default -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
   <!-- Font Awesome for social icons -->
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
-  <!-- Dynamiczne ładowanie custom czcionki z config.js -->
+  <!-- dynamic custom font -->
   <style id="custom-font-style"></style>
 </head>
 <body>
 
-<!-- ========== PARTICLES BACKGROUND ========== -->
+<!-- background -->
 <div id="particles-bg"></div>
 
-<!-- ========== NAVBAR ========== -->
+<!-- navbar -->
 <nav class="navbar" id="navbar">
   <div class="nav-inner">
     <div class="nav-logo" id="nav-logo">WojtekMC</div>
@@ -34,7 +34,7 @@
   </div>
 </nav>
 
-<!-- ========== HERO / BANNER ========== -->
+<!-- banner -->
 <section class="hero" id="home">
   <div class="hero-banner-wrap">
     <img id="hero-banner" src="assets/baner.png" alt="WojtekMC Banner" class="hero-banner" />
@@ -44,7 +44,7 @@
       <h1 class="hero-title" id="hero-title">WojtekMC</h1>
       <div class="hero-title-underline"></div>
     </div>
-    <p class="hero-tagline" id="hero-tagline">Anarchia Practice – Graj bez zasad, walcz o dominację!</p>
+    <p class="hero-tagline" id="hero-tagline">Anarchia Practice – Ćwicz i dominuj!</p>
     <div class="hero-badges">
       <span class="badge badge-anarchy">Anarchia</span>
       <span class="badge badge-practice">Practice</span>
@@ -64,7 +64,7 @@
   </div>
 </section>
 
-<!-- ========== IP SECTION ========== -->
+<!-- ip section -->
 <section class="ip-section" id="ip-section">
   <div class="container">
     <div class="section-header">
@@ -75,7 +75,7 @@
       <div class="ip-card-glow"></div>
       <div class="ip-info">
         <div class="ip-label">Adres IP Serwera</div>
-        <div class="ip-address" id="ip-display">play.wojtekmc.pl</div>
+        <div class="ip-address" id="ip-display">wojtekmc.fun</div>
         <div class="ip-version" id="ip-version">Wersja: 1.21+</div>
       </div>
       <button class="ip-copy-btn" onclick="copyIP()" id="copy-btn">
@@ -107,7 +107,7 @@
   </div>
 </section>
 
-<!-- ========== ABOUT SECTION ========== -->
+<!-- about section -->
 <section class="about-section" id="about">
   <div class="container">
     <div class="section-header">
@@ -134,7 +134,7 @@
   </div>
 </section>
 
-<!-- ========== SHOP SECTION ========== -->
+<!-- shop section -->
 <section class="shop-section" id="shop">
   <div class="container">
     <div class="section-header">
@@ -150,30 +150,30 @@
       <button class="shop-tab" data-tab="keys" onclick="switchTab('keys', this)">Inne</button>
     </div>
 
-    <!-- RANKS TAB -->
+    <!-- ranks tab -->
     <div class="shop-tab-content active" id="tab-ranks">
       <div class="ranks-grid" id="ranks-grid">
         <!-- filled by JS -->
       </div>
     </div>
 
-    <!-- PACKAGES TAB -->
+    <!-- bundles tab -->
     <div class="shop-tab-content" id="tab-packages">
       <div class="packages-grid" id="packages-grid">
         <!-- filled by JS -->
       </div>
     </div>
 
-    <!-- KEYS TAB -->
+    <!-- keys -->
     <div class="shop-tab-content" id="tab-keys">
       <div class="keys-grid" id="keys-grid">
-        <!-- filled by JS -->
+        <!-- js -->
       </div>
     </div>
   </div>
 </section>
 
-<!-- ========== PURCHASE MODAL ========== -->
+<!-- purchase modal -->
 <div class="modal-overlay" id="modal-overlay" onclick="closeModal(event)">
   <div class="modal" id="purchase-modal">
     <button class="modal-close" onclick="closeModalDirect()">X</button>
@@ -237,22 +237,22 @@
   </div>
 </div>
 
-<!-- ========== TOAST ========== -->
+<!-- toast -->
 <div class="toast" id="toast"></div>
 
-<!-- ========== SOCIALS / FOOTER ========== -->
+<!-- footer -->
 <footer class="footer" id="socials">
   <div class="footer-glow"></div>
   <div class="container">
     <div class="footer-top">
       <div class="footer-brand">
         <div class="footer-logo" id="footer-logo">WojtekMC</div>
-        <p class="footer-desc" id="footer-desc">Anarchia Practice – Graj bez zasad, walcz o dominację!</p>
+        <p class="footer-desc" id="footer-desc">Anarchia Practice – Ćwicz i dominuj!</p>
       </div>
       <div class="footer-socials">
         <h3 class="footer-socials-title">Znajdź nas</h3>
         <div class="social-icons" id="social-icons">
-          <!-- filled by JS -->
+          <!-- js -->
         </div>
       </div>
       <div class="footer-links">
